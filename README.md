@@ -1,0 +1,2 @@
+# RGL Voice iOS
+Experimental SwiftUI voice client. Open the Xcode project, select your signing team and configure your own HTTPS command endpoint in the app. The endpoint accepts POST JSON with a text field and returns JSON with ok, message and error fields. Use an authenticated private network; this client does not implement application-level authentication. Speech may use Apple's network recognition if on-device recognition is unavailable. Polish recognition. No private RGL endpoint included. Public extract has not been built or tested on iOS hardware.
