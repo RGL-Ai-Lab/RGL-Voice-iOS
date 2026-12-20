@@ -1,0 +1,25 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+ A00000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RGLVoiceApp.swift; sourceTree = "<group>"; };
+ A00000000000000000000002 = {isa = PBXBuildFile; fileRef = A00000000000000000000001; };
+ A00000000000000000000003 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = RGLVoice.app; sourceTree = BUILT_PRODUCTS_DIR; };
+ A00000000000000000000004 = {isa = PBXGroup; children = (A00000000000000000000001,A00000000000000000000005,); sourceTree = "<group>"; };
+ A00000000000000000000005 = {isa = PBXGroup; children = (A00000000000000000000003,); name = Products; sourceTree = "<group>"; };
+ A00000000000000000000006 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000002,); runOnlyForDeploymentPostprocessing = 0; };
+ A00000000000000000000007 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+ A00000000000000000000008 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+ A00000000000000000000009 = {isa = PBXNativeTarget; buildConfigurationList = A0000000000000000000000C; buildPhases = (A00000000000000000000006,A00000000000000000000007,A00000000000000000000008,); buildRules = (); dependencies = (); name = RGLVoice; productName = RGLVoice; productReference = A00000000000000000000003; productType = "com.apple.product-type.application"; };
+ A0000000000000000000000A = {isa = PBXProject; attributes = {LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; TargetAttributes = {A00000000000000000000009 = {CreatedOnToolsVersion = 16.0; };};}; buildConfigurationList = A0000000000000000000000B; compatibilityVersion = "Xcode 14.0"; developmentRegion = pl; hasScannedForEncodings = 0; knownRegions = (pl,en,Base); mainGroup = A00000000000000000000004; productRefGroup = A00000000000000000000005; projectDirPath = ""; projectRoot = ""; targets = (A00000000000000000000009,); };
+ A0000000000000000000000B = {isa = XCConfigurationList; buildConfigurations = (A0000000000000000000000D,A0000000000000000000000E,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+ A0000000000000000000000C = {isa = XCConfigurationList; buildConfigurations = (A0000000000000000000000F,A00000000000000000000010,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+ A0000000000000000000000D = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+ A0000000000000000000000E = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; SWIFT_COMPILATION_MODE = wholemodule; }; name = Release; };
+ A0000000000000000000000F = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "RGL Voice"; INFOPLIST_KEY_NSMicrophoneUsageDescription = "Mikrofon służy wyłącznie do wydawania poleceń głosowych w RGL."; INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Rozpoznawanie mowy w języku polskim do sterowania domem."; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; PRODUCT_BUNDLE_IDENTIFIER = pl.rglailab.voice; PRODUCT_NAME = "$(TARGET_NAME)"; MARKETING_VERSION = 0.1; CURRENT_PROJECT_VERSION = 1; TARGETED_DEVICE_FAMILY = 1; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; }; name = Debug; };
+ A00000000000000000000010 = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "RGL Voice"; INFOPLIST_KEY_NSMicrophoneUsageDescription = "Mikrofon służy wyłącznie do wydawania poleceń głosowych w RGL."; INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Rozpoznawanie mowy w języku polskim do sterowania domem."; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; PRODUCT_BUNDLE_IDENTIFIER = pl.rglailab.voice; PRODUCT_NAME = "$(TARGET_NAME)"; MARKETING_VERSION = 0.1; CURRENT_PROJECT_VERSION = 1; TARGETED_DEVICE_FAMILY = 1; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; }; name = Release; };
+ };
+ rootObject = A0000000000000000000000A;
+}
